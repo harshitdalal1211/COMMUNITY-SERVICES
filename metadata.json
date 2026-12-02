@@ -1,0 +1,6 @@
+{
+  "name": "Raah",
+  "description": "Skill gap diagnostic and personalized 4-to-8-week free learning roadmap recommender for students in India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
